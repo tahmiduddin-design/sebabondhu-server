@@ -1,3 +1,4 @@
 1. Added JWT token route and verification middleware
 2. Added upcoming events query and future date check
 3. Added joined events and user event management routes
+4. Documented API endpoints and server setup
