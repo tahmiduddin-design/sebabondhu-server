@@ -1,12 +1,10 @@
-# SebaBondhu — Social Development Events Platform
+# SebaBondhu Server
 
-**Live Site URL:** https://sebabondhu-client-bgr7.vercel.app
-
-SebaBondhu is a community-driven social service and event management web application where users can discover, create, join, and track local social development events such as winter clothes distribution, cleanups, tree plantation, and donation drives.
+Backend REST API for the **SebaBondhu** social development events platform, built with Node.js, Express.js, and MongoDB.
 
 ## Key Features
-- **Upcoming & Recent Events:** Browse upcoming community events sorted by date and view featured recent events on the home page.
-- **Create & Manage Events:** Logged-in users can create future-dated events and update or delete events they created.
-- **Event Participation (Joined Events):** Users can view event details, join upcoming events, and track all joined events in one place.
-- **Authentication & Route Protection:** Supports email/password and social login with session persistence and protected private routes.
-- **Light / Dark Theme & Responsive UI:** Includes a theme toggle and a responsive layout across mobile, tablet, and desktop screens.
+- **JWT Authentication:** Issues signed JSON Web Tokens (`/jwt`) and protects private routes via token verification middleware.
+- **Event Filtering & Date Validation:** Filters upcoming events by date, limits recent events, and blocks past or current dates on event creation.
+- **Owner-Verified CRUD Operations:** Allows users to create events, view their own events, and update or delete only events they created.
+- **Joined Events Tracking:** Prevents duplicate event joins and returns a user's joined events sorted by event date.
+- **CORS & Deployment Ready:** Configured with cross-origin support for the live client app and serverless deployment on Vercel.
