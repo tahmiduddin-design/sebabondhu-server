@@ -1,1 +1,2 @@
 1. Added JWT token route and verification middleware
+2. Added upcoming events query and future date check
